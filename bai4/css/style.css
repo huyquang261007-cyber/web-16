@@ -1,0 +1,16 @@
+body { background: #f8fafc; font-family: "Segoe UI", Arial, sans-serif; color: #1f2937; padding-bottom: 40px; }
+.shop-hero { background: linear-gradient(135deg, #1e1b4b, #7c3aed); color: #fff; text-align: center; padding: 50px 15px; margin-bottom: 36px; }
+.shop-hero h1 { margin: 0 0 8px; font-weight: 700; }
+.shop-hero p { margin: 0; opacity: .9; }
+.product-card { border: none; border-radius: 14px; overflow: hidden; box-shadow: 0 4px 14px rgba(15,23,42,.08); transition: transform .2s, box-shadow .2s; background: #fff; }
+.product-card:hover { transform: translateY(-4px); box-shadow: 0 12px 26px rgba(15,23,42,.15); }
+.product-img { width: 100%; height: auto; }   /* giữ tỉ lệ ảnh, không méo */
+.product-card .caption { padding: 16px 18px 20px; }
+.product-card h4 { margin: 0 0 6px; font-weight: 700; color: #1e1b4b; }
+.price { color: #dc2626; font-weight: 700; font-size: 17px; margin-bottom: 12px; }
+.btn-primary { background: #4f46e5; border-color: #4338ca; border-radius: 8px; font-weight: 600; }
+.btn-primary:hover { background: #4338ca; }
+.modal-content { border-radius: 14px; border: none; }
+.modal-header { border-bottom: none; padding-bottom: 0; }
+.modal-title { font-weight: 700; color: #1e1b4b; }
+.modal-body .product-modal-img { width: 100%; height: auto; border-radius: 10px; margin-bottom: 14px; }

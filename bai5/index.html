@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Công ty ABC</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Navbar thu gọn trên di động -->
+<nav class="navbar navbar-default navbar-fixed-top">
+  <div class="container">
+    <div class="navbar-header">
+      <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#menu">
+        <span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="#home">ABC Co.</a>
+    </div>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="nav navbar-nav navbar-right">
+        <li><a href="#about">Giới thiệu</a></li>
+        <li><a href="#services">Dịch vụ</a></li>
+        <li><a href="#team">Đội ngũ</a></li>
+        <li><a href="#contact">Liên hệ</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Section 1: Trang chủ -->
+<section id="home" class="hero">
+  <div class="container">
+    <h1>Giải pháp số cho doanh nghiệp</h1>
+    <p class="lead">Thiết kế và phát triển website, phần mềm theo nhu cầu của bạn.</p>
+    <a href="#contact" class="btn btn-accent btn-lg">Liên hệ ngay</a>
+  </div>
+</section>
+
+<!-- Section 2: Giới thiệu, có ảnh và danh sách -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="row">
+      <div class="col-xs-12 col-md-6">
+        <img src="img/office.svg" class="img-responsive about-img" alt="Văn phòng công ty ABC">
+      </div>
+      <div class="col-xs-12 col-md-6">
+        <h2>Giới thiệu</h2>
+        <p>Chúng tôi là đội ngũ trẻ, làm việc tận tâm, đúng hẹn và luôn lắng nghe khách hàng.</p>
+        <ul class="list-unstyled about-list">
+          <li><span class="glyphicon glyphicon-ok-circle"></span>Thành lập năm 2020</li>
+          <li><span class="glyphicon glyphicon-ok-circle"></span>Hơn 50 dự án đã triển khai</li>
+          <li><span class="glyphicon glyphicon-ok-circle"></span>Hỗ trợ kỹ thuật 24/7</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Section 3: Dịch vụ, grid 3 cột -->
+<section id="services" class="section section-alt">
+  <div class="container">
+    <div class="section-title"><h2>Dịch vụ</h2><span></span></div>
+    <div class="row">
+      <div class="col-xs-12 col-sm-4">
+        <div class="service">
+          <div class="icon-circle"><span class="glyphicon glyphicon-globe"></span></div>
+          <h3>Website</h3>
+          <p>Thiết kế web responsive, chuẩn SEO cơ bản.</p>
+        </div>
+      </div>
+      <div class="col-xs-12 col-sm-4">
+        <div class="service">
+          <div class="icon-circle"><span class="glyphicon glyphicon-phone"></span></div>
+          <h3>Ứng dụng</h3>
+          <p>Phát triển ứng dụng di động cho Android và iOS.</p>
+        </div>
+      </div>
+      <div class="col-xs-12 col-sm-4">
+        <div class="service">
+          <div class="icon-circle"><span class="glyphicon glyphicon-cog"></span></div>
+          <h3>Bảo trì</h3>
+          <p>Hỗ trợ kỹ thuật và cập nhật lâu dài.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Section 4: Đội ngũ, bảng -->
+<section id="team" class="section">
+  <div class="container">
+    <div class="section-title"><h2>Đội ngũ</h2><span></span></div>
+    <div class="table-responsive">
+      <table class="table table-striped table-bordered">
+        <thead>
+          <tr><th>Họ tên</th><th>Vị trí</th><th>Email</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Nguyễn Văn A</td><td>Trưởng nhóm</td><td>a@abc.vn</td></tr>
+          <tr><td>Trần Thị B</td><td>Thiết kế</td><td>b@abc.vn</td></tr>
+          <tr><td>Lê Văn C</td><td>Lập trình</td><td>c@abc.vn</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- Section 5: Form liên hệ -->
+<section id="contact" class="section section-alt">
+  <div class="container">
+    <div class="section-title"><h2>Liên hệ</h2><span></span></div>
+    <div class="row">
+      <div class="col-xs-12 col-md-6 col-md-offset-3">
+        <div class="contact-card">
+          <form>
+            <div class="form-group">
+              <label for="ten">Họ tên</label>
+              <input type="text" id="ten" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label for="mail">Email</label>
+              <input type="email" id="mail" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label for="nd">Nội dung</label>
+              <textarea id="nd" class="form-control" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Gửi tin nhắn</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container text-center">
+    <p>&copy; 2026 ABC Co. Bảo lưu mọi quyền. &middot; <a href="#home">Về đầu trang</a></p>
+  </div>
+</footer>
+
+<script src="js/jquery.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+</body>
+</html>
